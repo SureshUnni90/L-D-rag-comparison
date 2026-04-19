@@ -1,0 +1,314 @@
+==== L&D KNOWLEDGE BASE: SKILL & TRAINING DOCUMENTATION ====
+
+=== EMPLOYEES ===
+
+Employee: Ravi Kumar
+Role: Procurement Analyst
+Department: Supply Chain
+Skills: Procurement Basics, MS Excel
+Completed Courses: Procurement Basics (2023-06), MS Office Advanced (2023-09)
+Missing Skills: SAP MM, SAP SD
+Years of Experience: 3
+
+Employee: Priya Nair
+Role: SAP MM Consultant
+Department: IT
+Skills: SAP MM, SAP SD, Procurement Basics
+Completed Courses: SAP MM Fundamentals (2022-03), SAP MM Advanced (2022-09), SAP SD Introduction (2023-01), Procurement Basics (2021-11)
+Missing Skills: SAP CO, Change Management
+Years of Experience: 6
+
+Employee: Anand Raj
+Role: Supply Chain Executive
+Department: Supply Chain
+Skills: MS Excel
+Completed Courses: MS Office Advanced (2023-10)
+Missing Skills: SAP MM, Procurement Basics, Demand Planning
+Years of Experience: 2
+
+Employee: Meena S
+Role: L&D Coordinator
+Department: HR
+Skills: Instructional Design, MS Excel, LMS Admin
+Completed Courses: ADDIE Fundamentals (2022-05), LMS Administration (2023-02)
+Missing Skills: SAP Enable Now, Articulate Storyline
+Years of Experience: 4
+
+Employee: Karthik B
+Role: Finance Analyst
+Department: Finance
+Skills: SAP FI, MS Excel, Accounting Basics
+Completed Courses: SAP FI Fundamentals (2022-08), SAP FI Advanced (2023-03), Accounting Basics (2021-12)
+Missing Skills: SAP CO, Power BI
+Years of Experience: 5
+
+Employee: Deepa M
+Role: HRBP
+Department: HR
+Skills: HR Fundamentals, Recruitment, MS Excel
+Completed Courses: HR Foundation (2022-01), Talent Acquisition Basics (2022-07)
+Missing Skills: SAP HCM, Succession Planning
+Years of Experience: 4
+
+=== SKILLS CATALOG ===
+
+Skill: SAP MM (Materials Management)
+Domain: SAP Functional
+Description: SAP MM covers procurement, inventory management, and materials planning within the SAP ERP system. It integrates with SD, FI, and PP modules.
+Required For Roles: SAP MM Consultant, Procurement Analyst Senior, Supply Chain Manager
+Prerequisite Skills: Procurement Basics
+Proficiency Levels: Beginner, Intermediate, Advanced
+
+Skill: SAP SD (Sales & Distribution)
+Domain: SAP Functional
+Description: SAP SD manages the complete sales order process from order creation to billing. It integrates with MM and FI modules.
+Required For Roles: SAP SD Consultant, Sales Operations Analyst
+Prerequisite Skills: SAP MM (preferred)
+Proficiency Levels: Beginner, Intermediate, Advanced
+
+Skill: SAP FI (Financial Accounting)
+Domain: SAP Functional
+Description: SAP FI handles financial accounting including general ledger, accounts payable, accounts receivable, and asset accounting.
+Required For Roles: Finance Analyst, SAP FI Consultant
+Prerequisite Skills: Accounting Basics
+Proficiency Levels: Beginner, Intermediate, Advanced
+
+Skill: SAP CO (Controlling)
+Domain: SAP Functional
+Description: SAP CO covers internal cost accounting, profit center accounting, and management reporting. Closely tied to FI module.
+Required For Roles: Finance Manager, SAP CO Consultant
+Prerequisite Skills: SAP FI
+Proficiency Levels: Beginner, Intermediate, Advanced
+
+Skill: SAP HCM (Human Capital Management)
+Domain: SAP Functional
+Description: SAP HCM manages HR processes including payroll, org management, time management, and personnel administration.
+Required For Roles: HRBP Senior, SAP HCM Consultant
+Prerequisite Skills: HR Fundamentals
+Proficiency Levels: Beginner, Intermediate, Advanced
+
+Skill: SAP Enable Now
+Domain: SAP Tools
+Description: SAP Enable Now is a learning and performance support tool used to create interactive SAP training content, simulations, and WalkMe-style guides.
+Required For Roles: L&D Consultant, SAP Trainer
+Prerequisite Skills: Instructional Design, any SAP module knowledge
+Proficiency Levels: Beginner, Intermediate
+
+Skill: Procurement Basics
+Domain: Supply Chain
+Description: Foundational procurement concepts including purchase orders, vendor management, three-way matching, and sourcing strategy.
+Required For Roles: Procurement Analyst, Supply Chain Executive
+Prerequisite Skills: None
+Proficiency Levels: Beginner, Intermediate
+
+Skill: Instructional Design
+Domain: L&D
+Description: Application of ADDIE, SAM, and Bloom's Taxonomy to design effective learning experiences. Includes storyboarding and needs analysis.
+Required For Roles: L&D Coordinator, Instructional Designer, L&D Manager
+Prerequisite Skills: None
+Proficiency Levels: Beginner, Intermediate, Advanced
+
+Skill: Articulate Storyline
+Domain: L&D Tools
+Description: Rapid eLearning authoring tool used to build SCORM-compliant interactive courses. Industry standard for L&D professionals.
+Required For Roles: Instructional Designer, L&D Coordinator
+Prerequisite Skills: Instructional Design
+Proficiency Levels: Beginner, Intermediate, Advanced
+
+Skill: Power BI
+Domain: Analytics
+Description: Microsoft business intelligence tool for data visualization, dashboards, and reporting. Used across Finance, HR, and Operations.
+Required For Roles: Finance Analyst Senior, Business Analyst, L&D Analyst
+Prerequisite Skills: MS Excel
+Proficiency Levels: Beginner, Intermediate
+
+Skill: Change Management
+Domain: Consulting
+Description: Structured approach to transitioning teams through organizational and system changes. Essential for SAP implementation projects.
+Required For Roles: SAP Consultant Senior, Project Manager
+Prerequisite Skills: None
+Proficiency Levels: Beginner, Intermediate, Advanced
+
+Skill: Demand Planning
+Domain: Supply Chain
+Description: Forecasting and demand sensing techniques to optimize inventory and procurement cycles.
+Required For Roles: Supply Chain Executive, Demand Planner
+Prerequisite Skills: Procurement Basics, MS Excel
+Proficiency Levels: Beginner, Intermediate
+
+=== COURSES CATALOG ===
+
+Course: SAP MM Fundamentals
+Duration: 16 hours
+Mode: eLearning + Virtual Classroom
+Provider: Internal L&D
+Teaches Skills: SAP MM (Beginner)
+Prerequisite Courses: Procurement Basics
+Cost: INR 5000
+Available: Yes
+
+Course: SAP MM Advanced
+Duration: 24 hours
+Mode: Virtual Classroom
+Provider: Internal L&D
+Teaches Skills: SAP MM (Advanced)
+Prerequisite Courses: SAP MM Fundamentals
+Cost: INR 8000
+Available: Yes
+
+Course: SAP SD Introduction
+Duration: 12 hours
+Mode: eLearning
+Provider: Internal L&D
+Teaches Skills: SAP SD (Beginner)
+Prerequisite Courses: None (SAP MM recommended)
+Cost: INR 4000
+Available: Yes
+
+Course: SAP CO Basics
+Duration: 20 hours
+Mode: Virtual Classroom
+Provider: External - SAP Education
+Teaches Skills: SAP CO (Beginner)
+Prerequisite Courses: SAP FI Fundamentals
+Cost: INR 12000
+Available: Yes
+
+Course: SAP HCM Essentials
+Duration: 18 hours
+Mode: eLearning + Virtual Classroom
+Provider: Internal L&D
+Teaches Skills: SAP HCM (Beginner)
+Prerequisite Courses: HR Foundation
+Cost: INR 6000
+Available: Yes
+
+Course: SAP Enable Now Essentials
+Duration: 14 hours
+Mode: eLearning
+Provider: External - SAP Education
+Teaches Skills: SAP Enable Now (Intermediate)
+Prerequisite Courses: ADDIE Fundamentals
+Cost: INR 9000
+Available: Yes
+
+Course: Articulate Storyline Basics
+Duration: 10 hours
+Mode: eLearning (self-paced)
+Provider: Internal L&D
+Teaches Skills: Articulate Storyline (Beginner)
+Prerequisite Courses: None
+Cost: INR 2000
+Available: Yes
+
+Course: Procurement Basics
+Duration: 8 hours
+Mode: eLearning (self-paced)
+Provider: Internal L&D
+Teaches Skills: Procurement Basics (Beginner)
+Prerequisite Courses: None
+Cost: Free
+Available: Yes
+
+Course: Change Management Essentials
+Duration: 16 hours
+Mode: Virtual Classroom
+Provider: External - Prosci
+Teaches Skills: Change Management (Intermediate)
+Prerequisite Courses: None
+Cost: INR 15000
+Available: Yes
+
+Course: Power BI for Finance
+Duration: 12 hours
+Mode: eLearning (self-paced)
+Provider: Internal L&D
+Teaches Skills: Power BI (Beginner)
+Prerequisite Courses: None
+Cost: INR 3000
+Available: Yes
+
+Course: Demand Planning 101
+Duration: 10 hours
+Mode: eLearning
+Provider: Internal L&D
+Teaches Skills: Demand Planning (Beginner)
+Prerequisite Courses: Procurement Basics
+Cost: INR 3500
+Available: Yes
+
+Course: Succession Planning Workshop
+Duration: 8 hours
+Mode: Workshop (in-person)
+Provider: External - Korn Ferry
+Teaches Skills: Succession Planning (Beginner)
+Prerequisite Courses: HR Foundation
+Cost: INR 18000
+Available: Quarterly
+
+=== ROLES & REQUIREMENTS ===
+
+Role: Procurement Analyst
+Level: Junior to Mid
+Department: Supply Chain
+Required Skills: Procurement Basics, MS Excel
+Nice to Have: SAP MM, Demand Planning
+Career Progression: Supply Chain Executive → Supply Chain Manager
+
+Role: SAP MM Consultant
+Level: Mid to Senior
+Department: IT
+Required Skills: SAP MM, Procurement Basics
+Nice to Have: SAP SD, SAP CO, Change Management
+Career Progression: SAP Practice Lead → Solution Architect
+
+Role: Finance Analyst
+Level: Junior to Mid
+Department: Finance
+Required Skills: SAP FI, Accounting Basics, MS Excel
+Nice to Have: SAP CO, Power BI
+Career Progression: Finance Manager → CFO
+
+Role: L&D Coordinator
+Level: Junior to Mid
+Department: HR
+Required Skills: Instructional Design, LMS Admin
+Nice to Have: Articulate Storyline, SAP Enable Now
+Career Progression: L&D Manager → Head of L&D
+
+Role: HRBP
+Level: Mid
+Department: HR
+Required Skills: HR Fundamentals, Recruitment
+Nice to Have: SAP HCM, Succession Planning
+Career Progression: Senior HRBP → HR Manager
+
+Role: Supply Chain Executive
+Level: Mid
+Department: Supply Chain
+Required Skills: Procurement Basics, MS Excel
+Nice to Have: SAP MM, Demand Planning, SAP SD
+Career Progression: Supply Chain Manager → Head of Supply Chain
+
+=== TRAINING POLICIES ===
+
+Policy: Mandatory Annual Training
+All employees must complete a minimum of 20 hours of learning per year.
+Compliance is tracked through the LMS and reported to department heads quarterly.
+
+Policy: Role Readiness Framework
+Employees are considered role-ready when they have completed all Required Skills for their current role.
+Promotion eligibility requires role-ready status plus at least one Nice-to-Have skill.
+
+Policy: Prerequisite Enforcement
+Employees cannot enroll in a course if they have not completed its prerequisite course.
+Exceptions can be approved by the L&D Manager with documented justification.
+
+Policy: SAP Training Priority
+SAP module training is prioritized for employees in IT, Finance, Supply Chain, and HR departments.
+Internal SAP courses are subsidized at 100% for these departments.
+External SAP courses are subsidized at 75%.
+
+Policy: Budget Allocation
+Annual training budget per employee: INR 25,000 for junior roles, INR 40,000 for mid roles, INR 60,000 for senior roles.
+Budget is managed at department level and allocated by L&D Manager.

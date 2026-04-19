@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Environment variables (contains API keys - never push this!)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB local storage
+chroma_db/
+
+# VS Code settings
+.vscode/
